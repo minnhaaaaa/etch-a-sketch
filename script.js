@@ -30,7 +30,7 @@ for (let i=0;i<256;i++){
     })
     div.addEventListener("mouseleave", function (){
         setTimeout(function() {
-        div.style.backgroundColor = "white";
+        div.style.backgroundColor = "black";
         }, 1000);
     })
 }
